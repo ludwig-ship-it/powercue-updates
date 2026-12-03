@@ -9,6 +9,26 @@
         <language>en</language>
 
         <item>
+            <title>Beta 1.0.35 (78)</title>
+            <pubDate>Wed, 02 Dec 2026 22:52:33 -0500</pubDate>
+            <sparkle:version>78</sparkle:version>
+            <sparkle:shortVersionString>1.0.35</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+                <ul>
+                    <li><b>Meters on the recording bar.</b> While a take records, the bar shows a level meter for the microphone and one for the computer audio, so you can see that both are coming in. A muted sound keeps its meter, greyed. A sound the take does not record has&#160;none.</li>
+                    <li><b>Delete a take.</b> Take saved has a bin button beside Show in Finder, and the last take's More menu has Delete. PowerCue asks first, then moves the take's whole folder to the Trash. You can put it back from&#160;there.</li>
+                    <li>A deleted take's number is not used again: after Intro Take 1 is deleted, the next take is Intro Take&#160;2.</li>
+                    <li>Everything in PowerCue 1.0.34: bullets in the editor, the preview that matches the prompter, the background color, color pairs and colors for screen&#160;directions.</li>
+                    <li><b>A 14-day trial.</b> If you tried a PowerCue Beta before 1.0.33, you get 14 days again, counted from the first time you open 1.0.33 or later. Later updates do not start it&#160;again.</li>
+                </ul>
+            ]]></description>
+            <enclosure url="https://github.com/ludwig-ship-it/powercue-updates/releases/download/v1.0.35-beta.78/PowerCue-Beta.dmg"
+                       sparkle:edSignature="UD1rFqhBlyJuZlGVTsc9t1TjPZ5u3RO6lEpEBivch0kOfap09SvjxaBJHdKJrpQTgFMddQp0jMZHCeHB1stpAQ=="
+                       length="14985475"
+                       type="application/octet-stream"/>
+        </item>
+        <item>
             <title>Beta 1.0.34 (76)</title>
             <pubDate>Wed, 25 Nov 2026 12:19:46 -0500</pubDate>
             <sparkle:version>76</sparkle:version>
