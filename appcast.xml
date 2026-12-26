@@ -9,6 +9,30 @@
         <language>en</language>
 
         <item>
+            <title>Version 1.0.35</title>
+            <pubDate>Sat, 26 Dec 2026 18:10:50 -0500</pubDate>
+            <sparkle:version>87</sparkle:version>
+            <sparkle:shortVersionString>1.0.35</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+                <ul>
+                    <li><b>A microphone that is unplugged no longer costs you the sound.</b> If it is disconnected during a recording, PowerCue says so and goes on with another one: the Mac's default input, or the built-in microphone. Plug yours back in and it is recorded again. The recording is not cut, and the saved take says what was recorded and&#160;when.</li>
+                    <li><b>Meters on the recording bar</b> for the computer audio and each microphone that records. Rest the pointer on a meter to see which microphone it&#160;is.</li>
+                    <li><b>Delete a take</b> from Take saved or from the last take's More menu. PowerCue asks first, then moves it to the&#160;Trash.</li>
+                    <li><b>The screen recording can have its own microphone.</b> Under Screen sound, choose Same as camera or any connected microphone. Needs macOS 15 or&#160;later.</li>
+                    <li><b>PowerCue asks before it records something else than you chose.</b> If the display, the camera or the microphone is not there, it says so before the take starts. A saved take says where its microphone audio is&#160;missing.</li>
+                    <li><b>Clear a selection in words.</b> Clear is on the selection's frame, in its field and in the quick bar's Selection&#160;menu.</li>
+                    <li><b>The date and time in take names.</b> On by default. The switch is under&#160;Destination.</li>
+                    <li><b>New Recording.</b> The clock, Pause and Record are at the right, the Screen and Camera switches say what is recorded, and Screen sound shows meters before you&#160;record.</li>
+                    <li>PowerCue stays open around a recording when its last window closes. Before, that could end the&#160;recording.</li>
+                </ul>
+            ]]></description>
+            <enclosure url="https://github.com/ludwig-ship-it/powercue-updates/releases/download/v1.0.35/PowerCue.dmg"
+                       sparkle:edSignature="h+aNEXyxz8al9XhYREvG+dA3OBQvGArb72L2dz7t8VPZjJStVK+/OHJBqa4mwOYSt5MF8Pfbv3jUTeKJYbuADw=="
+                       length="15165818"
+                       type="application/octet-stream"/>
+        </item>
+        <item>
             <title>Version 1.0.34</title>
             <pubDate>Wed, 25 Nov 2026 17:54:04 -0500</pubDate>
             <sparkle:version>77</sparkle:version>
